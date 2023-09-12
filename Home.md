@@ -14,7 +14,6 @@ href="file:///C:/Users/OXILLI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 <link rel=Edit-Time-Data
 href="file:///C:/Users/OXILLI~1/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
 <!--[if !mso]>
-<style>
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
@@ -648,7 +647,6 @@ href="file:///C:/Users/OXILLI~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -898,9 +896,7 @@ ol
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
 <!--[if gte mso 10]>
-<style>
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
